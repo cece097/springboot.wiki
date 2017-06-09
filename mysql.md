@@ -13,6 +13,7 @@ from boot.tb_course c
 left join boot.tb_score sc on c.ID = sc.C_ID 
 left join boot.tb_studuct s on s.ID = sc.S_ID 
 order by sc.SCORE desc;`
+
 `select s.NAME,c.NAME, sc.SCORE 
 from boot.tb_score sc 
 left join boot.tb_course c on c.ID = sc.C_ID 
