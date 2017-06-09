@@ -8,6 +8,7 @@
 
 结果不一样：
    原因：有的课程无学生选择时
+
 `select s.NAME,c.NAME, sc.SCORE 
 from boot.tb_course c 
 left join boot.tb_score sc on c.ID = sc.C_ID 
